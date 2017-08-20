@@ -4,7 +4,7 @@
 * [Capítulo 4](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-4)
 * [Capítulo 5](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-5)
 * [Capítulo 6](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-6)
-* [Capítulo 7](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-7)
+* [7. Gerência de Engenharia de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK/_edit#7-ger%C3%AAncia-de-engenharia-de-software)
 * [Capítulo 8](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-8)
 * [Capítulo 9](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-9)
 * [Capítulo 10](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-10)
@@ -20,7 +20,10 @@
 ## Capítulo 4
 ## Capítulo 5
 ## Capítulo 6
-## Capítulo 7
+## 7. Gerência de Engenharia de Software
+
+A engenharia de software contém partes de gerência de projeto em seu escopo para assegurar que os serviços de engenharia de software são entregues de forma eficiente e que beneficiam as partes interessadas. Essa área de conhecimento da engenharia de software abrange tanto no nível organizacional, gerência de projeto e gerência do programa de métricas.  
+
 ## Capítulo 8
 ## Capítulo 9
 ## Capítulo 10

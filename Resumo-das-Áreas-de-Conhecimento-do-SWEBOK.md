@@ -4,7 +4,7 @@
 * [Capítulo 4](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-4)
 * [Capítulo 5](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-5)
 * [Capítulo 6](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-6)
-* [7. Gerência de Engenharia de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK/_edit#7-ger%C3%AAncia-de-engenharia-de-software)
+* [7. Gerência de Engenharia de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#7-ger%C3%AAncia-de-engenharia-de-software)
 * [Capítulo 8](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-8)
 * [Capítulo 9](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-9)
 * [Capítulo 10](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-10)

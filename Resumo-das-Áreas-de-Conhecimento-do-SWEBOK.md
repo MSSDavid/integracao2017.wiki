@@ -15,8 +15,17 @@
 * [15. Fundamentos da Engenharia](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#15-fundamentos-da-engenharia)
 
 ## 1. Requisitos de Software
+
+Os requisitos de um software expressam as necessidades de um software para que ele atenda um determinado propósito. Os requisitos podem tanto detalhar o comportamento e funções do software, quanto também suas restrições e limitações. A área de requisitos de software engloba todo o processo envolvendo a coleta (elicitação), análise, especificação e validação dos requisitos. Esta área é fundamental para que o software tenha um resultado esperado, pois todo o projeto é desenvolvido com base nos requisitos coletados e validados, caso esses requisitos não estejam em conformidade com a real necessidade, pode acontecer da construção de um produto que não resolva o problema proposto. Esta área também trata da classificação dos requisitos em grupos, para simplificar a análise e rastreamento dos mesmos.
+
 ## 2. Design de Software
+
+Esta área de conhecimento engloba a estrutura arquitetural do software, os componentes, módulos, interfaces, etc, com base nos requisitos coletados e validados, pois os requisitos são o mapa para a construção de uma arquitetura que satisfaça a necessidade do produto a ser desenvolvido.
+
 ## 3. Construção de Software
+
+A implementação do software está dentro desta área, também faz parte desta área os testes de unidade, de integração, o que torna ela extremamente relacionada com as áreas de Design e Testes. As questões de linguagem, codificação, complexidade, reutilização, integração, qualidade, dentre outras também são tratadas dentro desta área.
+
 ## Capítulo 4
 ## Capítulo 5
 ## Capítulo 6

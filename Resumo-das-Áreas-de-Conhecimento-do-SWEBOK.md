@@ -6,7 +6,7 @@
 * [Capítulo 6](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-6)
 * [7. Gerência de Engenharia de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#7-ger%C3%AAncia-de-engenharia-de-software)
 * [8. Processo de Engenharia de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#8-processo-de-engenharia-de-software)
-* [Capítulo 9](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-9)
+* [9. Modelos e Métodos de Engenharia de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#9-modelos-e-m%C3%A9todos-de-engenharia-de-software)
 * [Capítulo 10](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-10)
 * [Capítulo 11](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-11)
 * [Capítulo 12](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-12)

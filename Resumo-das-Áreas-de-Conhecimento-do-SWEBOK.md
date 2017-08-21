@@ -30,8 +30,15 @@ A implementação do software está dentro desta área, também faz parte desta 
 
 O teste de software consiste em ma verificação dinâmica, para avaliar se um determinado programa se comporta de forma esperada, em um escopo finito de casos de teste, correspondentes aos requisitos funcionais e não funcionais, definidos durante a modelagem do sistema.
 
-## Capítulo 5
-## Capítulo 6
+## 5. Manutenção de Software
+
+Após o a finalização de um projeto de software, se o mesmo continuar operante, naturalmente ele sofrerá                mudanças e necessitará evoluir. Dessa forma, defeitos serão descobertos, operações de mudança de ambiente                 e novas requisições dos usuários. Assim, a manutenção do ciclo de vida do software se da, desde a primeira 
+implementação de uma funcionalidade ate o dia em que o mesmo deixa de ser utilizado, garantindo assim o software                satisfaça as necessidades de seus usuários.
+
+## 6. Gerência de configuração
+
+A gerência de configuração de software, é responsável por identificar a configuração de um sistema, sobre                 diferentes perspectivas no decorrer do tempo, com o propósito de controlar sistematicamente as mudanças nos                 processos de configuração e manutenção, garantindo a integridade e rastreabilidade ao longo do ciclo de vida do                 software/sistema.
+
 ## 7. Gerência de Engenharia de Software
 
 A engenharia de software contém partes de gerência de projeto em seu escopo para assegurar que os serviços de engenharia de software são entregues de forma eficiente e que beneficiam as partes interessadas. Essa área de conhecimento da engenharia de software abrange tanto no nível organizacional, gerência de projeto e gerência do programa de métricas.  

@@ -26,7 +26,10 @@ Esta área de conhecimento engloba a estrutura arquitetural do software, os comp
 
 A implementação do software está dentro desta área, também faz parte desta área os testes de unidade, de integração, o que torna ela extremamente relacionada com as áreas de Design e Testes. As questões de linguagem, codificação, complexidade, reutilização, integração, qualidade, dentre outras também são tratadas dentro desta área.
 
-## Capítulo 4
+## 4. Teste de software
+
+O teste de software consiste em ma verificação dinâmica, para avaliar se um determinado programa se comporta de forma esperada, em um escopo finito de casos de teste, correspondentes aos requisitos funcionais e não funcionais, definidos durante a modelagem do sistema.
+
 ## Capítulo 5
 ## Capítulo 6
 ## 7. Gerência de Engenharia de Software

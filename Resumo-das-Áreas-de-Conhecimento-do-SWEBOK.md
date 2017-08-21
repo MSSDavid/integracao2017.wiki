@@ -37,7 +37,10 @@ A engenharia de software contém partes de gerência de projeto em seu escopo pa
 
 Processo de Engenharia de software é um conjunto de atividades que transformam entradas em saídas. Muitos dos processors das engenharias tradicionais consistem em transformar artefatos físicos em outras coisas mas a engenharia de software transforma ideias em produtos de software. 
 
-## Capítulo 9
+## 9. Modelos e Métodos de Engenharia de Software
+
+Modelos de engenharia de software têm o objetivo de tornar as atividades sistemáticas, repetíveis e orientadas ao sucesso. Modelagens e ferramentas são usadas para ajudar o engenheiro de software a criar um produto apropriado às partes interessadas. 
+
 ## Capítulo 10
 ## Capítulo 11
 ## Capítulo 12

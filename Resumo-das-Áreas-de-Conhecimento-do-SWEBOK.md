@@ -29,3 +29,14 @@ A engenharia de software contém partes de gerência de projeto em seu escopo pa
 ## Capítulo 10
 ## Capítulo 11
 ## Capítulo 12
+## 13. Fundamentos da Computação
+
+Para a engenharia de software, a Ciência da Computação se aplica de forma correta pois esta é uma disciplina em que problemas encontrados podem ser resolvidos em base na Ciência da Computação. Nisso os fundamentos da computação possuem 17 tópicos que poderiam ser divididos para ser apreendidos com firmeza, mas para isso devem ser consideradas como uma coleção de tópicos logicamente conectados que englobam a engenharia de software em geral.
+
+## 14. Fundamentos Matemáticos
+
+A área de Fundamentos Matemáticos ajuda o engenheiro de software a entender melhor em algoritmos a lógica do programa. Com isso um engenheiro de software que tenha esse domínio consiga uma abstração precisa da aplicação, os fundamentos matemáticos então vão relatar as técnicas básicas para identificar um conjunto de regras para o raciocínio no contexto do sistema. Sendo assim os fundamentos matemáticos podem ajudar um engenheiro de software a desenvolver melhor suas habilidades para identificar e descrever tal lógica.
+
+## 15. Fundamentos da Engenharia
+
+Para a Engenharia de software algo importante que deve-se considerar são os fundamentos aplicados dentro da Engenharia. Nessa área métodos empíricos, técnicas experimentais, analise estatística, medição, design, modelagem, entre outros são conhecimentos que permitirá que os engenheiros desenvolvam e mantenham softwares de forma mais eficiente e efetiva.

@@ -33,7 +33,10 @@ A implementação do software está dentro desta área, também faz parte desta 
 
 A engenharia de software contém partes de gerência de projeto em seu escopo para assegurar que os serviços de engenharia de software são entregues de forma eficiente e que beneficiam as partes interessadas. Essa área de conhecimento da engenharia de software abrange tanto no nível organizacional, gerência de projeto e gerência do programa de métricas.  
 
-## Capítulo 8
+## 9. Processo de Engenharia de Software
+
+Processo de Engenharia de software é um conjunto de atividades que transformam entradas em saídas. Muitos dos processors das engenharias tradicionais consistem em transformar artefatos físicos em outras coisas mas a engenharia de software transforma ideias em produtos de software. 
+
 ## Capítulo 9
 ## Capítulo 10
 ## Capítulo 11

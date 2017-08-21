@@ -5,7 +5,7 @@
 * [Capítulo 5](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-5)
 * [Capítulo 6](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-6)
 * [7. Gerência de Engenharia de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#7-ger%C3%AAncia-de-engenharia-de-software)
-* [Capítulo 8](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-8)
+* [8. Processo de Engenharia de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#8-processo-de-engenharia-de-software)
 * [Capítulo 9](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-9)
 * [Capítulo 10](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-10)
 * [Capítulo 11](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-11)
@@ -33,7 +33,7 @@ A implementação do software está dentro desta área, também faz parte desta 
 
 A engenharia de software contém partes de gerência de projeto em seu escopo para assegurar que os serviços de engenharia de software são entregues de forma eficiente e que beneficiam as partes interessadas. Essa área de conhecimento da engenharia de software abrange tanto no nível organizacional, gerência de projeto e gerência do programa de métricas.  
 
-## 9. Processo de Engenharia de Software
+## 8. Processo de Engenharia de Software
 
 Processo de Engenharia de software é um conjunto de atividades que transformam entradas em saídas. Muitos dos processors das engenharias tradicionais consistem em transformar artefatos físicos em outras coisas mas a engenharia de software transforma ideias em produtos de software. 
 

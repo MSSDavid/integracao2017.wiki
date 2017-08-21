@@ -1,7 +1,7 @@
 * [1. Requisitos de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#1-requisitos-de-software)
 * [2. Design de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#2-design-de-software)
 * [3. Construção de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#3-construção-de-software)
-* [Capítulo 4](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-4)
+* [4. Teste de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#4-teste-de-software)
 * [Capítulo 5](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-5)
 * [Capítulo 6](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-6)
 * [7. Gerência de Engenharia de Software](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#7-ger%C3%AAncia-de-engenharia-de-software)

@@ -10,9 +10,9 @@
 * [Capítulo 10](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-10)
 * [Capítulo 11](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-11)
 * [Capítulo 12](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-12)
-* [Capítulo 13](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-13)
-* [Capítulo 14](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-14)
-* [Capítulo 15](https://github.com/MSSDavid/integracao2017/wiki/_new#cap%C3%ADtulo-15)
+* [13. Fundamentos da Computação](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#13-fundamentos-da-computa%C3%A7%C3%A3o)
+* [14. Fundamentos Matemáticos](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#14-fundamentos-matem%C3%A1ticos)
+* [15. Fundamentos da Engenharia](https://github.com/MSSDavid/integracao2017/wiki/Resumo-das-%C3%81reas-de-Conhecimento-do-SWEBOK#15-fundamentos-da-engenharia)
 
 ## 1. Requisitos de Software
 ## 2. Design de Software

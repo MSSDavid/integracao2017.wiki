@@ -30,6 +30,9 @@
 4.1.2 Questões chave
 4.1.1 Relacionamento de teste com outras atividades
 4.2 Nível de testes
+4.2.1 o alvo do teste
+4.2.2 Objetivos do teste
+4.3 Baseando na intuição de engenharia de software e na experiência.
 4.3 técnicas de teste 
 4.4 medidas relacionadas ao teste
 4.5 Processo de teste

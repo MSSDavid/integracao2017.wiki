@@ -37,9 +37,9 @@
 
 ## 7. Gerência de Engenharia de Software
 
-    ### 7.1
-    ### 7.2
-    ### 7.3
+### 7.1  
+### 7.2
+### 7.3
 
 ## 8. Processo de Engenharia de Software
 

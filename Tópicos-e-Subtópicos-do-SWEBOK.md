@@ -38,8 +38,15 @@
 ## 7. Gerência de Engenharia de Software
 
 ### 7.1 Iniciação e Definição de Escopo 
-#### 7.2 Determinação e Negociação de Requisitos
-### 7.3 
+#### 7.1.1 Determinação e Negociação de Requisitos
+#### 7.1.2
+### 7.2
+####
+### 7.3
+### 7.4
+### 7.5
+### 7.6
+### 7.7 
 
 ## 8. Processo de Engenharia de Software
 

@@ -51,9 +51,18 @@ Processo de Engenharia de software é um conjunto de atividades que transformam 
 
 Modelos de engenharia de software têm o objetivo de tornar as atividades sistemáticas, repetíveis e orientadas ao sucesso. Modelagens e ferramentas são usadas para ajudar o engenheiro de software a criar um produto apropriado às partes interessadas. 
 
-## Capítulo 10
-## Capítulo 11
-## Capítulo 12
+## 10. Qualidade de Software
+
+Qualidade em software tem o objetivo de satisfazer necessidades explicitas e implícitas necessárias para a solução do problema proposto. Basicamente atender aos requisitos aprovados pelos stakeholders definidos no documento de requisitos.
+
+## 11. Prática em Engenharia de Software Profissional
+
+A Prática em Engenharia de Software Profissional tem como objetivo garantir que os Engenheiros de Software tem as habilidades, conhecimentos e atitudes necessárias para praticar a Engenharia de Software de uma maneira profissional, ética e responsável.
+
+## 12. Economia em Engenharia de Software
+
+A Economia em Engenharia de Software tem como objetivo abordar a Engenharia de Software em um contexto de negócios, ou seja, em um contexto econômico. O sucesso de um software, serviço e solução dependem de uma boa gerência de custos em Engenharia de Software.
+
 ## 13. Fundamentos da Computação
 
 Para a engenharia de software, a Ciência da Computação se aplica de forma correta pois esta é uma disciplina em que problemas encontrados podem ser resolvidos em base na Ciência da Computação. Nisso os fundamentos da computação possuem 17 tópicos que poderiam ser divididos para ser apreendidos com firmeza, mas para isso devem ser consideradas como uma coleção de tópicos logicamente conectados que englobam a engenharia de software em geral.

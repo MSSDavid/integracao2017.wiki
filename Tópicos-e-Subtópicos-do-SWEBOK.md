@@ -25,8 +25,15 @@
 
 
 ## 4. Teste de software
-
-
+4.1 Teste de software fundamentais
+4.1.1 Terminologia de relacionamento de teste
+4.1.2 Questões chave
+4.1.1 Relacionamento de teste com outras atividades
+4.2 Nível de testes
+4.3 técnicas de teste 
+4.4 medidas relacionadas ao teste
+4.5 Processo de teste
+4.5 Ferramentas de teste de software
 
 ## 5. Manutenção de Software
 

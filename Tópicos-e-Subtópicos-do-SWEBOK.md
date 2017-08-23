@@ -32,11 +32,20 @@
 4.2 Nível de testes
 4.2.1 o alvo do teste
 4.2.2 Objetivos do teste
-4.3 Baseando na intuição de engenharia de software e na experiência.
-4.3 técnicas de teste 
+4.3 técnicas de teste
+4.3.1 Baseando na intuição de engenharia de software e na experiência.
+4.3.2 Técnicas baseadas em domínio de entrada
+4.3.3 Técnicas baseadas em código
+4.3.4 Técnicas baseadas em erros
+4.3.5 Técnicas baseadas em uso
+4.3.6 Técnicas de teste baseadas em modelos
+4.3.7 Técnicas baseadas na natureza da Aplicação
+4.3.8 Seleção e combinação de técnicas
+
 4.4 medidas relacionadas ao teste
 4.5 Processo de teste
 4.5 Ferramentas de teste de software
+
 
 ## 5. Manutenção de Software
 

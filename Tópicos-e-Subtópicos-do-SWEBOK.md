@@ -75,6 +75,7 @@
 
 ## 13. Fundamentos da Computação
 
+### 13.1 Técnicas de resolução de problemas
 
 ## 14. Fundamentos Matemáticos
 

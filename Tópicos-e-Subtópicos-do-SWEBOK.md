@@ -169,7 +169,8 @@
 ### 13.15.3. Robustez do software
 ### 13.16. Factores Humanos do Desenvolvedor Básico
 ### 13.16.1. Estrutura
-### 13.16.2. Comentários 17. Desenvolvimento seguro de software e Manutenção
+### 13.16.2. Comentários 
+### 13.17. Desenvolvimento seguro de software e Manutenção
 ### 13.17.1. Segurança de requisitos de software
 ### 13.17.2. Segurança de design de software
 ### 13.17.3. Segurança de Construção de Software

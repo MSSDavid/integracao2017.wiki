@@ -68,9 +68,78 @@
 #### 2.2.5. Erros e exceções e tolerância a falhas
 #### 2.2.6. Interação e Apresentação
 #### 2.2.7. Segurança
+### 2.3. Estrutura e arquitetura de software
+#### 2.3.1. Estruturas arquiteturais e pontos de vista
+#### 2.3.2. Estilos arquiteturais
+#### 2.3.3. Padrões de Design
+#### 2.3.4. Decisões de design de arquitetura
+#### 2.3.5. Famílias de Programas e Frameworks
+### 2.4. Projeto de interface do usuário
+#### 2.4.1. Princípio geral do projeto de interface do usuário
+#### 2.4.2. Problemas de design da interface do usuário
+#### 2.4.3. O Design de Modalidades de Interação do Usuário
+#### 2.4.4. Apresentação do Design de Informações
+#### 2.4.5. Processo de design da interface do usuário
+#### 2.4.6. Localização e Internacionalização
+#### 2.4.7. Metáforas e modelos conceituais
+### 2.5. Análise e Avaliação de Qualidade de Design de Software
+#### 2.5.1. Atributos de qualidade
+#### 2.5.2. Técnicas de análise e avaliação de qualidade
+#### 2.5.3. Medição
+### 2.6. Noções de Design de Software
+#### 2.6.1. Descrições Estruturais (Visão estática)
+#### 2.6.2. Descrições Comportamentais (Visão dinâmica)
+### 2.7. Estratégias e Métodos de Design de Software
+#### 2.7.1. Estratégias gerais
+#### 2.7.2. Design orientado a função (estruturado)
+#### 2.7.3. Design orientado a objetos
+#### 2.7.4. Design centrado na estrutura de dados
+#### 2.7.5. Design baseado em componentes (CBD)
+#### 2.7.6. Outros métodos
+### 2.8. Ferramentas de design de software
 
 ## 3. Construção de Software
-
+### 3.1. Fundamentos de Construção de Software
+#### 3.1.1. Minimizar a complexidade
+#### 3.1.2. Antecipação de mudanças
+#### 3.1.3. Construção para Verificação
+#### 3.1.4. Reúso
+#### 3.1.5. Padrões em Construção
+### 3.2. Gerenciando Construção
+#### 3.2.1. Construção em modelos de ciclo de vida
+#### 3.2.2. Planejamento de Construção
+#### 3.2.3. Medição de construção
+### 3.3. Considerações Práticas
+#### 3.3.1. Projeto de construção
+#### 3.3.2. Linguagens de construção
+#### 3.3.3. Codificação
+#### 3.3.4. Teste de construção
+#### 3.3.5. Construção para o reúso
+#### 3.3.6. Construção com reúso
+#### 3.3.7. Qualidade da construção
+#### 3.3.8. Integração
+### 3.4. Tecnologias de Construção
+#### 3.4.1. Design e uso da API
+#### 3.4.2. Problemas de tempo de execução orientados a objetos
+#### 3.4.3. Parametrização e genéricos
+#### 3.4.4. Asserções, Design por contrato e Programação defensiva
+#### 3.4.5. Manipulação de erros, exceções e Tolerância a Falhas
+#### 3.4.6. Modelos executáveis
+#### 3.4.7. Técnicas de construção baseadas em estado e orientadas por mesa
+#### 3.4.8. Configuração de tempo de execução e internacionalização
+#### 3.4.9. Processamento de entrada baseado em gramática
+#### 3.4.10. Primitivas de Concorrência
+#### 3.4.11. Middleware
+#### 3.4.12. Métodos de Construção para Software Distribuído
+#### 3.4.13. Construindo Sistemas Heterogêneos
+#### 3.4.14. Análise de desempenho e ajuste
+#### 3.4.15. Normas de plataforma
+#### 3.4.16. Programando first-test
+### 3.5. Ferramentas de Construção
+#### 3.5.1. Ambientes de Desenvolvimento
+#### 3.5.2. Construtores GUI
+#### 3.5.3. Ferramentas de teste de unidade
+#### 3.5.4. Perfis, análise de desempenho e ferramentas de corte
 
 ## 4. Teste de software
 4.1 Teste de software fundamentais

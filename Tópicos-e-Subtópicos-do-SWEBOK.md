@@ -92,6 +92,49 @@
 ## 13. Fundamentos da Computação
 
 ### 13.1 Técnicas de resolução de problemas
+### 13.1.2. Formulando o problema real
+1.3. Analisar o problema
+1.4. Projete uma estratégia de pesquisa de soluções
+1.5. Solução de problemas usando programas
+2. Abstração]
+2.1. Níveis de Abstração
+2.2. Encapsulamento
+2.3. Hierarquia
+2.4. Abstrações Alternativas
+3. Fundamentos de programação
+3.1. O processo de programação
+3.2. Paradigmas de programação
+4. Noções básicas sobre linguagem de programação
+4.1. Visão geral da linguagem de programação
+4.2. Sintaxe e Semântica de Programação línguas
+4.3. Linguagens de programação de baixo nível
+4.4. Linguagens de Programação de Alto Nível
+4.5. Programação Declarativa vs. Imprativa línguas
+
+5. Ferramentas e técnicas de depuração
+5.1. Tipos de erros
+5.2. Técnicas de depuração
+5.3. Ferramentas de depuração
+6. Estrutura e representação de dados
+6.1. Visão geral da estrutura de dados
+6.2. Tipos de estrutura de dados
+6.3. Operações em estruturas de dados
+7. Algoritmos e complexidade
+7.1. Visão geral de Algoritmos
+7.2. Atributos de Algoritmos
+7.3. Análise Algorítmica
+7.4. Estratégias de projeto algorítmico
+7.5. Estratégias de análise algorítmica
+8. Conceito Básico de um Sistema
+8.1. Propriedades do Sistema Emergent
+8.2. Engenharia de sistemas
+8.3. Visão geral de um sistema de computador
+9. Organização de computadores
+
+
+
+
+
 
 ## 14. Fundamentos Matemáticos
 

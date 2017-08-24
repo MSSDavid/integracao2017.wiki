@@ -183,6 +183,31 @@
 
 
 ## 14. Fundamentos Matemáticos
+### 14.1. Definir, Relações, Funções
+### 14.1.1. Definir Operações
+### 14.1.2. Propriedades do Set
+### 14.1.3. Relação e Função
+### 14.2. Lógica básica
+### 14.2.1. Lógica proposicional
+### 14.2.2. Lógica de predicado
+### 14.3. Técnicas de Prova
+### 14.3.1. Métodos de provar teoremas
+### 14.4. Fundamentos da contagem
+### 14.5. Gráficos e Árvores
+### 14.5.1. Gráficos
+### 14.5.2. Árvores
+### 14.6. Probabilidade discreta
+### 14.7. Máquinas de estado finito
+### 14.8. Gramática
+### 14.8.1. Reconhecimento de Idioma
+### 14.9. Precisão numérica, precisão e erros
+### 14.10. Teoria dos números
+### 14.10.1. Divisibilidade
+### 14.10.2. Prime Number,GCD
+### 14.11. Estruturas algébricas
+### 14.1.1. Grupo
+### 14.11.2. argolas
+
 
 
 ## 15. Fundamentos da Engenharia

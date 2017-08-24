@@ -91,46 +91,91 @@
 
 ## 13. Fundamentos da Computação
 
-### 13.1 Técnicas de resolução de problemas
+### 13.1. Técnicas de resolução de problemas
 ### 13.1.2. Formulando o problema real
-1.3. Analisar o problema
-1.4. Projete uma estratégia de pesquisa de soluções
-1.5. Solução de problemas usando programas
-2. Abstração]
-2.1. Níveis de Abstração
-2.2. Encapsulamento
-2.3. Hierarquia
-2.4. Abstrações Alternativas
-3. Fundamentos de programação
-3.1. O processo de programação
-3.2. Paradigmas de programação
-4. Noções básicas sobre linguagem de programação
-4.1. Visão geral da linguagem de programação
-4.2. Sintaxe e Semântica de Programação línguas
-4.3. Linguagens de programação de baixo nível
-4.4. Linguagens de Programação de Alto Nível
-4.5. Programação Declarativa vs. Imprativa línguas
-
-5. Ferramentas e técnicas de depuração
-5.1. Tipos de erros
-5.2. Técnicas de depuração
-5.3. Ferramentas de depuração
-6. Estrutura e representação de dados
-6.1. Visão geral da estrutura de dados
-6.2. Tipos de estrutura de dados
-6.3. Operações em estruturas de dados
-7. Algoritmos e complexidade
-7.1. Visão geral de Algoritmos
-7.2. Atributos de Algoritmos
-7.3. Análise Algorítmica
-7.4. Estratégias de projeto algorítmico
-7.5. Estratégias de análise algorítmica
-8. Conceito Básico de um Sistema
-8.1. Propriedades do Sistema Emergent
-8.2. Engenharia de sistemas
-8.3. Visão geral de um sistema de computador
-9. Organização de computadores
-
+### 13.1.3. Analisar o problema
+### 13.1.4. Projete uma estratégia de pesquisa de soluções
+### 13.1.5. Solução de problemas usando programas
+### 13.2. Abstração]
+### 13.2.1. Níveis de Abstração
+### 13.2.2. Encapsulamento
+### 13.2.3. Hierarquia
+### 13.2.4. Abstrações Alternativas
+### 13.3. Fundamentos de programação
+### 13.3.1. O processo de programação
+### 13.3.2. Paradigmas de programação
+### 13.4. Noções básicas sobre linguagem de programação
+### 13.4.1. Visão geral da linguagem de programação
+### 13.4.2. Sintaxe e Semântica de Programação línguas
+### 13.4.3. Linguagens de programação de baixo nível
+### 13.4.4. Linguagens de Programação de Alto Nível
+### 13.4.5. Programação Declarativa vs. Imprativa línguas
+### 13.5. Ferramentas e técnicas de depuração
+### 13.5.1. Tipos de erros
+### 13.5.2. Técnicas de depuração
+### 13.5.3. Ferramentas de depuração
+### 13.6. Estrutura e representação de dados
+### 13.6.1. Visão geral da estrutura de dados
+### 13.6.2. Tipos de estrutura de dados
+### 13.6.3. Operações em estruturas de dados
+### 13.7. Algoritmos e complexidade
+### 13.7.1. Visão geral de Algoritmos
+### 13.7.2. Atributos de Algoritmos
+### 13.7.3. Análise Algorítmica
+### 13.7.4. Estratégias de projeto algorítmico
+### 13.7.5. Estratégias de análise algorítmica
+### 13.8. Conceito Básico de um Sistema
+### 13.8.1. Propriedades do Sistema Emergent
+### 13.8.2. Engenharia de sistemas
+### 13.8.3. Visão geral de um sistema de computador
+### 13.9. Organização de computadores
+### 13.9.2. Sistemas digitais
+### 13.9.3. Lógica Digital
+### 13.9.4. Expressão de dados de computador
+### 13.9.5. A Unidade Central de Processamento (CPU)
+### 13.9.6. Organização do Sistema de Memória
+### 13.9.7. Entrada e Saída (E / S)
+### 13.10. Princípios básicos do compilador
+### 13.10.1. Visão geral do compilador / intérprete
+### 13.10.2. Interpretação e Compilação
+### 13.10.3. O Processo de Compilação
+### 13.11. Princípios básicos dos sistemas operacionais
+### 13.11.1. Visão geral dos sistemas operacionais
+### 13.11.2. Tarefas de um sistema operacional
+### 13.11.3. Abstrações do sistema operacional
+### 13.11.4. Classificação de sistemas operacionais
+### 13.12. Base de dados básico e gerenciamento de dados
+### 13.12.1. Entidade e Esquema
+### 13.12.2. Sistemas de gerenciamento de banco de dados (SGBD)
+### 13.12.3. Linguagem de consulta do banco de dados
+### 13.12.4. Tarefas dos pacotes de DBMS
+### 13.12.5. Gestão de dados
+### 13.12.6. Mineração de dados
+### 13.13. Fundamentos de Comunicação de Rede
+### 13.13.1. Tipos de rede
+### 13.13.2. Componentes básicos da rede
+### 13.13.3. Protocolos e padrões de rede
+### 13.13.4. A Internet
+### 13.13.5. Internet das Coisas
+### 13.13.6. Rede Privada Virtual (VPN
+### 13.14. Computação Paralela e Distribuída
+### 13.14.1. Computação Paralela e Distribuída Visão geral
+### 13.14.2. Diferença entre Paralelo e Distribuído Informática
+### 13.14.3. Computação Paralela e Distribuída Modelos
+### 13.14.4. Questões principais na computação distribuída
+### 13.15. Fatores humanos básicos do usuário
+### 13.15.1. Entrada e saída
+### 13.15.2. Mensagens de erro
+### 13.15.3. Robustez do software
+### 13.16. Factores Humanos do Desenvolvedor Básico
+### 13.16.1. Estrutura
+### 13.16.2. Comentários 17. Desenvolvimento seguro de software e Manutenção
+### 13.17.1. Segurança de requisitos de software
+### 13.17.2. Segurança de design de software
+### 13.17.3. Segurança de Construção de Software
+### 13.17.4. Segurança de teste de software
+### 13.17.5. Construa segurança na engenharia de software Processo
+### 13.17.6. Diretrizes de segurança do software
 
 
 

@@ -55,7 +55,19 @@
 ### 1.8. Ferramentas de Requisitos de Software
 
 ## 2. Design de Software
-
+### 2.1. Fundamentos de Design de Software
+#### 2.1.1. Conceitos gerais de design
+#### 2.1.2. O Contexto de Design de software
+#### 2.1.3. O processo de design de software
+#### 2.1.4. Princípios de design de software
+### 2.2. Questões-chave no design de software
+#### 2.2.1. Concorrência
+#### 2.2.2. Controle e Manipulação de Eventos
+#### 2.2.3. Persistência de dados
+#### 2.2.4. Distribuição de componentes
+#### 2.2.5. Erros e exceções e tolerância a falhas
+#### 2.2.6. Interação e Apresentação
+#### 2.2.7. Segurança
 
 ## 3. Construção de Software
 

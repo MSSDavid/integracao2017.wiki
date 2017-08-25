@@ -214,7 +214,7 @@
 #### 6.5.3 Auditoria de baseline de software
 ### 6.6 Gerenciamento de realease de software 
 #### 6.6.1 Construção de software
-### 6.6.2 Gerenciamento de realease de software 
+#### 6.6.2 Gerenciamento de realease de software 
 ### 6.7 Ferramentas de gerenciamento de software
  
 ## 7. Gerência de Engenharia de Software

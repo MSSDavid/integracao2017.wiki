@@ -141,36 +141,82 @@
 #### 3.5.3. Ferramentas de teste de unidade
 #### 3.5.4. Perfis, análise de desempenho e ferramentas de corte
 
-## 4. Teste de software
-4.1 Teste de software fundamentais
-4.1.1 Terminologia de relacionamento de teste
-4.1.2 Questões chave
-4.1.1 Relacionamento de teste com outras atividades
-4.2 Nível de testes
-4.2.1 o alvo do teste
-4.2.2 Objetivos do teste
-4.3 técnicas de teste
-4.3.1 Baseando na intuição de engenharia de software e na experiência.
-4.3.2 Técnicas baseadas em domínio de entrada
-4.3.3 Técnicas baseadas em código
-4.3.4 Técnicas baseadas em erros
-4.3.5 Técnicas baseadas em uso
-4.3.6 Técnicas de teste baseadas em modelos
-4.3.7 Técnicas baseadas na natureza da Aplicação
-4.3.8 Seleção e combinação de técnicas
-
-4.4 medidas relacionadas ao teste
-4.5 Processo de teste
-4.5 Ferramentas de teste de software
-
-
+### 4. Teste de software
+### 4.1 Fundamentos de teste de software
+#### 4.1.1 Terminologia de relacionamento de teste
+#### 4.1.2 Questões chave
+#### 4.1.1 Relacionamento de teste com outras atividades
+### 4.2 Nível de testes
+#### 4.2.1 o alvo do teste
+#### 4.2.2 Objetivos do teste
+#### 4.3 técnicas de teste
+#### 4.3.1 Baseando na intuição de engenharia de software e na experiência.
+#### 4.3.2 Técnicas baseadas em domínio de entrada
+#### 4.3.3 Técnicas baseadas em código
+#### 4.3.4 Técnicas baseadas em erros
+#### 4.3.5 Técnicas baseadas em uso
+#### 4.3.6 Técnicas de teste baseadas em modelos
+#### 4.3.7 Técnicas baseadas na natureza da Aplicação
+#### 4.3.8 Seleção e combinação de técnicas
+### 4.4 medidas relacionadas ao teste
+#### 4.4.1 Avaliação do Programa em Teste
+#### 4.4.2 Avaliação dos Testes Realizados
+### 4.5 Processo de teste
+#### 4.5.1 Considerações práticas
+#### 4.5.2 Atividades de teste
+### 4.6 Ferramentas de teste de software
+#### 4.6.1 Suporte a ferramentas de teste
+#### 4.6.2 Categorias de ferramentas
+ 
 ## 5. Manutenção de Software
-
-
-## 6. Gerência de configuração
-
-
-
+### 5.1 Fundamentos da manutenção de software
+#### 5.1.1 Definições e terminologias 
+#### 5.1.2 Natureza da manutenção 
+#### 5.1.3 Necessidade de manutenção 
+#### 5.1.4 Maioria dos custos de manutenção
+#### 5.1.5 Evolução do software
+#### 5.1.6 Categorias de manutenção
+### 5.2 Questões chave em manutenção de software 
+#### 5.2.1 Questões técnicas  
+#### 5.2.2 Problemas de gestão
+#### 5.2.3 Estimativa de custo de manutenção 
+#### 5.2.4 Medição de manutenção de software
+### 5.3 Processo de manutenção
+#### 5.3.1 Processos de manutenção 
+#### 5.3.1 Atividades de manutenção
+### 5.4 Técnicas de manutenção 
+#### 5.4.1 Compreensão de programas
+#### 5.4.2 Reengenharia
+#### 5.4.3 engenharia reversa 
+#### 5.4.4 Migração
+#### 5.4.5 Aposentadoria
+### 5.5 Ferramentas de manutenção de software 
+## 6. Gerência de configuração de software
+### 6.1 Gerência do processo de SCM 
+#### 6.1.1 Contexto organizacional 
+#### 6.1.2 Restrições e orientação para o processo SCM
+#### 6.1.3 Planejamento para o SCM 
+#### 6.1.4 Plano SCM 
+#### 6.1.4 Vigilância da gerência de configuração de software 
+### 6.2 Identificação da configuração de software 
+#### 6.2.1 Identificando itens a serem controlados 
+#### 6.2.2 Biblioteca de software 
+### 6.3 Controle de configuração de software
+#### 6.3.1 Solicitando, avaliando e aprovando Alterações de software
+#### 6.3.2 Implementando alterações de software
+#### 6.3.3 Desvios e renúncias
+### 6.4 Contabilidade do estado da configuração do software
+#### 6.4.1 Informação do estado de configuração de software
+#### 6.4.2 Relatório de Status da Configuração do Software
+### 6.5 Auditoria de configuração de software
+#### 6.5.1 Auditoria funcional de configuração de software 
+#### 6.5.2 Auditoria física de configuração de software 
+#### 6.5.3 Auditoria de baseline de software
+### 6.6 Gerenciamento de realease de software 
+#### 6.6.1 Construção de software
+### 6.6.2 Gerenciamento de realease de software 
+### 6.7 Ferramentas de gerenciamento de software
+ 
 ## 7. Gerência de Engenharia de Software
 
 ### 7.1 Iniciação e Definição de Escopo 

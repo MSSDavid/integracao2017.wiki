@@ -282,22 +282,59 @@
 
 ## 12. Economia em Engenharia de Software
 
-###
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
-#### 
+### 12.1 Fundamentos da economia em engenharia de software
+#### 12.1.1 Finanças
+#### 12.1.2 Contabilidade
+#### 12.1.3 Controle
+#### 12.1.4 Fluxo de caixa
+#### 12.1.5 Processo de tomada de decisões
+#### 12.1.6 Avaliação
+#### 12.1.7 Inflação
+#### 12.1.8 Depreciação
+#### 12.1.9 Taxação
+#### 12.1.10 Valor-Tempo do dinheiro
+#### 12.1.11 Eficiência
+#### 12.1.12 Eficácia
+#### 12.1.13 Produtividade
+### 12.2 Ciclo de Vida Econômico
+#### 12.2.1 Produto
+#### 12.2.2 Projeto
+#### 12.2.3 Programa
+#### 12.2.4 Portfólio
+#### 12.2.5 Ciclo de vida do produto
+#### 12.2.6 Ciclo de vida do projeto
+#### 12.2.7 Propostas
+#### 12.2.8 Decisões de investimento
+#### 12.2.9 Planejando o horizonte
+#### 12.2.10 Preços e avaliação de preços
+#### 12.2.11 Custos e avaliação de custos
+#### 12.2.12 Medição da performance
+#### 12.2.13 Gestão de valor ganho
+#### 12.2.14 Decisões de terminação
+#### 12.2.15 Decisões de reposição e aposentadoria
+### 12.3 Incerteza e risco
+#### 12.3. Metas, estimativas e planos
+#### 12.3. Técnicas de estimativa
+#### 12.3. Endereçamento de incertezas
+#### 12.3. Priorização
+#### 12.3. Decisões sob risco
+#### 12.3. Decisões sob incertezas
+### 12.4 Métodos de análise econômica
+#### 12.4.1 Análise de decisão para lucro
+#### 12.4.2 Taxa mínima de retorno aceitável
+#### 12.4.3 Retorno do investimento
+#### 12.4.4 Retorno do capital empregado
+#### 12.4.5 Análise custo benefício
+#### 12.4.6 Análise custo eficácia
+#### 12.4.7 Análise "Break-Even"
+#### 12.4.8 Caso de negócio
+#### 12.4.9 Estimativa de múltiplos atributos
+#### 12.4.10 Análise de otimização
+### 12.5 Considerações práticas
+#### 12.5. O princípio do "bom o suficiente"
+#### 12.5. Economia livre de fricção
+#### 12.5. Ecosistemas
+#### 12.5. "Offshoring" e "Outsourcing"
 
 ## 13. Fundamentos da Computação
 

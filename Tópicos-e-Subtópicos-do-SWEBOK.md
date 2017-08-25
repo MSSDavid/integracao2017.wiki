@@ -238,30 +238,66 @@
 
 ## 10. Qualidade de Software
 
-### 10.1. Fundamentos de qualidade de software
+### 10.1 Fundamentos de qualidade de software
 #### 10.1.1 A cultura e ética da engenharia de software
 #### 10.1.2 Valores e custos da qualidade
 #### 10.1.3 Características e modelos de qualidade
 #### 10.1.4 Melhorias na qualidade de software
 #### 10.1.5 Segurança de software
-### 10.2. Processos de gestão da qualidade de software
+### 10.2 Processos de gestão da qualidade de software
 #### 10.2.1 Garantia da qualidade de software
 #### 10.2.2 Verificação e validação
 #### 10.2.3 Revisões e audições
-### 10.3. Considerações práticas
+### 10.3 Considerações práticas
 #### 10.3.1 Requisitos de qualidade de software
 #### 10.3.2 Caracterização de defeitos
 #### 10.3.3 Técnicas de gestão da qualidade de software
 #### 10.3.4 Medição da qualidade de software
-### 10.4. Ferramentas de qualidade de software
+### 10.4 Ferramentas de qualidade de software
 
 ## 11. Prática em Engenharia de Software Profissional
+
+### 11.1 Profissionalismo
+#### 11.1.1 Credenciamento, certificação e licenciamento
+#### 11.1.2 Códigos de ética e conduta profissional
+#### 11.1.3 Natureza e papel de sociedades profissionais
+#### 11.1.4 Natureza e papel de padrões de engenharia de software
+#### 11.1.5 Impacto econômico de software
+#### 11.1.6 Contratos de trabalho
+#### 11.1.7 Questões legais
+#### 11.1.8 Documentação
+#### 11.1.9 Análise de "perde-e-ganha"
+### 11.2 Dinâmica de grupo e psicologia
+#### 11.2.1 Dinâmicas de trabalho em grupos/equipes
+#### 11.2.2 Conhecimento individual
+#### 11.2.3 Lidando com complexidade de problemas
+#### 11.2.4 Interagindo com Stakeholders
+#### 11.2.5 Lidando com incertezas e ambiguidades
+#### 11.2.6 Lidando com ambientes multiculturais
+### 11.3 Habilidades de Comunicação
+#### 11.3.1 Lendo, entendendo e resumindo
+#### 11.3.1 Escrevendo
+#### 11.3.1 Comunicação de grupos e equipes
+#### 11.3.1 Habilidades de apresentação
+
+## 12. Economia em Engenharia de Software
 
 ###
 #### 
 #### 
-## 12. Economia em Engenharia de Software
-
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
+#### 
 
 ## 13. Fundamentos da Computação
 

@@ -238,10 +238,28 @@
 
 ## 10. Qualidade de Software
 
+### 10.1. Fundamentos de qualidade de software
+#### 10.1.1 A cultura e ética da engenharia de software
+#### 10.1.2 Valores e custos da qualidade
+#### 10.1.3 Características e modelos de qualidade
+#### 10.1.4 Melhorias na qualidade de software
+#### 10.1.5 Segurança de software
+### 10.2. Processos de gestão da qualidade de software
+#### 10.2.1 Garantia da qualidade de software
+#### 10.2.2 Verificação e validação
+#### 10.2.3 Revisões e audições
+### 10.3. Considerações práticas
+#### 10.3.1 Requisitos de qualidade de software
+#### 10.3.2 Caracterização de defeitos
+#### 10.3.3 Técnicas de gestão da qualidade de software
+#### 10.3.4 Medição da qualidade de software
+### 10.4. Ferramentas de qualidade de software
 
 ## 11. Prática em Engenharia de Software Profissional
 
-
+###
+#### 
+#### 
 ## 12. Economia em Engenharia de Software
 
 

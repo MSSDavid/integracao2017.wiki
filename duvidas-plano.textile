@@ -1,4 +1,4 @@
-Aula 1: 15/08/2017
+#### Aula 1: 15/08/2017
 João Pedro Salgado Di Cavalcanti Cunha: não se aplica.
 
 David Matheus Santos Sousa: não se aplica. 
@@ -9,7 +9,7 @@ Samuel Rocha Costa: não se aplica.
 
 Breno de Melo Gomes: não se aplica.
  
-Aula 2: 19/08/2017
+#### Aula 2: 19/08/2017
 David Matheus Santos Sousa: os temas prontos do GitHub pages podem ser usados no trabalho?
 
 João Pedro Salgado Di Cavalcanti Cunha: não se aplica
@@ -18,16 +18,14 @@ Breno de Melo Gomes: não se aplica.
 
 Samuel Rocha Costa: não se aplica.
 
-Aula 3: 22/08/2017
-
+#### Aula 3: 22/08/2017
 Breno de Melo Gomes: não se aplica.
 
 Samuel Rocha Costa: não se aplica.
 
 David Matheus Santos Sousa: não se aplica.
 
-Aula 4: 26/08/2017
-
+#### Aula 4: 26/08/2017
 Samuel Rocha Costa: não se aplica.
 
 David Matheus Santos Sousa: não se aplica.

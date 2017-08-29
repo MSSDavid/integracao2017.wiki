@@ -221,20 +221,34 @@
 
 ### 7.1 Iniciação e Definição de Escopo 
 #### 7.1.1 Determinação e Negociação de Requisitos
-#### 7.1.2
-### 7.2
-####
-### 7.3
-### 7.4
-### 7.5
-### 7.6
-### 7.7 
+#### 7.1.2 Processo para revisão dos Requisitos
+### 7.2 Planejamento do Projeto de Software
+#### 7.2.1 Planejamento do Processo
+#### 7.2.2 Determinar resultados
+#### 7.2.3 Etimativa de custo, tempo e esforços
+#### 7.2.4 Alocação de Recursos
+#### 7.2.5 Gerenciamento de Riscos
+#### 7.2.6 Gerência de Qualidade
+#### 7.2.7 Gerenciamento do plano
+### 7.3 Promulgação do Projeto de Software
+### 7.4 Revisão e avaliação
+### 7.5 Encerramento
+### 7.6 Métricas de Engenharia de Software
+### 7.7 Ferramentas de gerenciamento na engenharia de software
 
 ## 8. Processo de Engenharia de Software
-
+### 8.1 Definição de Processo de Software
+### 8.2 Ciclo de vida do software
+### 8.3 Avaliação e melhoria do processo de software
+### 8.4 Avaliação do Software
+### 8.5 Ferramentas de processo de software
 
 ## 9. Modelos e Métodos de Engenharia de Software
-
+### 9.
+### 9.
+### 9.
+### 9.
+### 9.
 
 ## 10. Qualidade de Software
 

@@ -231,9 +231,22 @@
 #### 7.2.6 Gerência de Qualidade
 #### 7.2.7 Gerenciamento do plano
 ### 7.3 Promulgação do Projeto de Software
+#### 7.3.1 Implementação dos planos
+
 ### 7.4 Revisão e avaliação
+#### 7.4.1 Determinar satisfação dos requisitos
+#### 7.4.2 Revisar e avaliar a execução
+
 ### 7.5 Encerramento
+#### 7.5.1 Determinar o encerramento
+#### 7.5.2 Encerrar atividades
+
 ### 7.6 Métricas de Engenharia de Software
+#### 7.6.1 Estabelecer e sustentar compromissos de medição
+#### 7.6.2 Planejar o processo de medição
+#### 7.6.3 Executar o processo de medição
+#### 7.6.4 Avaliar a medição
+
 ### 7.7 Ferramentas de gerenciamento na engenharia de software
 
 ## 8. Processo de Engenharia de Software
@@ -244,11 +257,20 @@
 ### 8.5 Ferramentas de processo de software
 
 ## 9. Modelos e Métodos de Engenharia de Software
-### 9.
-### 9.
-### 9.
-### 9.
-### 9.
+### 9.1 Modelagem
+#### 9.1.1 Princípios de modelagem
+#### 9.1.2 Propriedades e expressões dos modelos
+#### 9.1.3 Sintaxe e semântica
+#### 9.1.4 Precondições, poscondições e invariantes
+
+### 9.2 Tipos de modelos
+#### 9.2.1 Modelagem de informação
+#### 9.2.2 Modelagem comportamental
+#### 9.2.3 Modelagem de estrutura
+
+### 9.3 Análises de modelos
+
+### 9.4 Métodos de Engenharia de Software
 
 ## 10. Qualidade de Software
 

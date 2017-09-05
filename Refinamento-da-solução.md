@@ -1,8 +1,8 @@
-# Definição da estrutura de dados utilizada para o armazenamento das informações 
-## A pesquisa irá fazer uma busca nas palavras chaves armazenadas em um arquivo json, resultando em uma coleção de tópicos encontrados com a palavra chave buscada, cada tópico irá levar à uma página com o conteudo completo do mesmo.
+## Definição da estrutura de dados utilizada para o armazenamento das informações 
+#### A pesquisa irá fazer uma busca nas palavras chaves armazenadas em um arquivo json, resultando em uma coleção de tópicos encontrados com a palavra chave buscada, cada tópico irá levar à uma página com o conteudo completo do mesmo.
 
-
-{
+>
+    {
     "topicos": [
         {
         "titulo": "Computação e Sociedade",
@@ -23,4 +23,3 @@
     ]
     }
 
-sdfsdfsd

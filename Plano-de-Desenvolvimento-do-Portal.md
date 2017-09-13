@@ -70,16 +70,16 @@ Todas as páginas do portal irão apresentar conteúdo a respeito do PPC, então
 As atividades que deverão ser executadas para implementação e implantação do portal estão descristas abaixo
 
 #### 1. Criação das páginas dos tópicos
-* **Criação das páginas dos tópicos: ** 
+* **Criação das páginas dos tópicos:** 
 Para cada tópico que foi definido nas atividades anteriores existirá uma página especifica. Nessa atividade essas páginas são desenvolvidas.
 
-* **Criação do Design planejado: **
+* **Criação do Design planejado:**
 O Layout definido nas atividades anteriores deverá ser implementado nessa atividade, para que o mesmo se aplique a todas as páginas do portal.
 
-* **Criação do conteúdo das áreas da HomePage: **
+* **Criação do conteúdo das áreas da HomePage:**
 A HomePage irá exibir um conteúdo para cada área definida para ser exibida na HomePage, está página inicial estará dividida em várias áreas, o conteúdo que seja exibido para qualquer área será definido nessa atividade.
 
-* **Implementação das Funções: **
+* **Implementação das Funções:**
 As funções necessárias para executar o projeto (pesquisa, apresentação de dados) deverão ser implementados nessa atividade
 
 * **Implementação das Exigências de Acessibilidade:**

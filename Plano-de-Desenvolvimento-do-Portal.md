@@ -69,7 +69,6 @@ Todas as páginas do portal irão apresentar conteúdo a respeito do PPC, então
 ### 9. Atividades de Implementação.
 As atividades que deverão ser executadas para implementação e implantação do portal estão descristas abaixo
 
-#### 1. Criação das páginas dos tópicos
 * **Criação das páginas dos tópicos:** 
 Para cada tópico que foi definido nas atividades anteriores existirá uma página especifica. Nessa atividade essas páginas são desenvolvidas.
 

@@ -12,3 +12,6 @@ Leitura e compreensão dos requisitos apresentados pelo cliente.
 
 ### Wireframes/Esboço do Site 
 Apresentação ao cliente de um protótipo de como será  produto que resolverá o problema. Nesta etapa é necessária a aprovação do cliente. 
+
+### Site Map 
+Com os requisitos em mãos, um mapa do site deve ser proposto pela equipe e aprovado pelo cliente. 

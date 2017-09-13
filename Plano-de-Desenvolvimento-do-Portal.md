@@ -3,3 +3,12 @@
 **Responsabilidades da Equipe**
  
   Para o desenvolvimento do Portal Web ("presença na web") foi estabelecido um método de desenvolvimento junto com cada atividade a ser realizada. Cada atividade estabelecida no método de desenvolvimento do projeto, terá a responsabilidade para cada integrante garantir que essas atividades sejam executadas:
+
+### Reunião Inicial  
+Reunião e aulas iniciais onde é apresentado o problema a ser resolvido através de uma página web.  
+
+### Levantamento de Requisitos 
+Leitura e compreensão dos requisitos apresentados pelo cliente.  
+
+### Wireframes/Esboço do Site 
+Apresentação ao cliente de um protótipo de como será  produto que resolverá o problema. Nesta etapa é necessária a aprovação do cliente. 

@@ -81,7 +81,7 @@ A página de conterá todos os dados do PPC segmentados em áreas e tópicos. Os
 Todas as páginas do portal irão apresentar conteúdo a respeito do PPC, então todos os aspectos das atividades anteriores deverão ser tratados nessa, mas no caso para a definição do layout dos conteúdos que serão exibidos.
  
 ### 9. Atividades de Implementação.
-As atividades que deverão ser executadas para implementação e implantação do portal estão descristas abaixo
+As atividades que deverão ser executadas para implementação e implantação do portal estão descristas abaixo  
 _As etapas referentes a essa atividade poderão ser dividas entre os membros da equipe._
 
 * **Criação das páginas dos tópicos:** 

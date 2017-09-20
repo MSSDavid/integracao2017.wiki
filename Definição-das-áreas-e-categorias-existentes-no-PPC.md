@@ -8,17 +8,42 @@
 ### Exposição de Motivos
 
 ## Contexto
+### Da aptidão do Instituto de Informática
+### Da carência de mão de obra
+### Dos indicadores socioeconômicos regionais
+
+## Exposição de Motivos
+
 ## Objetivos
+### Objetivos geral
+### Objetivos específicos
+
 ## Expectativa da formação do Profissional
+### Perfil do egresso
+### Habilidades do egresso
+
 ## Princípios Norteadores
-## Núcelo Docente Extruturante (NDE
+### Formação Ética e Função Social do Profissional
+### Formação Técnica
+### Estratégia da Definição das Disciplinas
+### Articulação entre Teoria e Prática Profissional
+### Interdisciplinaridade
+### Disciplina "Prática em Engenharia de Software"
+### Atividades Supervisionadas
+
+## Núcelo Docente Extruturante (NDE)
+
 ## Política e Gestão não-obrigatório
+
 ## Trabalho de Conclusão de Curso (TCC)
+
 ## Integração Ensino, Pesquisa e Extensão
+
 ## Avaliações e Políticas
 ### Avaliação do processo de ensino e aprendizagem
 ### Avaliação do projeto de curso
 ### Política de Qualificação
+
 ## Requisitos legais e normativos
 ### Libras
 ### Política de educação ambiental
@@ -29,6 +54,7 @@
 ### Programa institucional
 ### Diretrizes nacionais para Educação em Direitos Humanos
 ### Proteção dos direitos da pessoa com Transtornos do Espectro Autista
+
 ## Estrutura Curricular
 ### Matriz Curricular
 ### Núcleo Livre
@@ -36,6 +62,7 @@
 ### Distribuição da carga  horária
 ### Fluxo sugerido
 ### Pré-requisitos
+
 ## Disciplinas de formação básica(obrigatórias)
 ### Computação e Sociedade 
 ### Introdução à Programação

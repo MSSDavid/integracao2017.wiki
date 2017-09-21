@@ -83,8 +83,89 @@
 ### Projeto de Software
 
 ## Disciplinas Optativas
+### Sistemas Operacionais
+### Pesquisa Operacional
+### Linguagens Formais a Autômatos
+### Redes de Computadores
+### Introdução à Língua Brasileira de Sinais
+### Compiladores
+### Sistemas Distribuídos
 
-## Disciplinas Específicas
+## Disciplinas Específicas de Engenharia de Software
+### Condições mínimas
+### Construção de Software
+### Modelagem de Software
+### Processo de Software 
+### Engenharia de Sistemas
+### Design de Software
+### Domínios de Software
+### Processo de Qualidade de Software
+### Gerência de Projeto de Software
+### Software Concorrente e Distribuído
+### Experiência do Usuário de Software
+### Arquitetura de Software
+### Requisitos de Software
+### Governança e Gestão de Serviços de Software
+### Software para Sistemas Obíquos
+### Software para a persistência de Dados
+### Padrões de Arquitetura de Software
+### Teste de Software
+### Metodologia e Experimentação em Engenharia de Software
+### Mercado e Economia de Software
+### Prática em Engenharia de Software
+### Referências
+## Apêndice A
+### Tabelas equivalência 
+## Apêndice B
+### Disciplinas de formação básica (obrigatórias)
+### Computação e Sociedade 
+### Introdução à Programação
+### Cálculo 1A
+### Fundamentos de Matemática para Computação
+### Arquitetura de Computadores
+### Algoritmos e Estruturas de Dados I
+### Probabilidade e Estatísticas A
+### Álgebra Linear
+### Lógica Matemática
+### Programação Orientada a Objetos
+### Algoritmos e Estruturas de Dados 2
+### Linguagens e Paradigmas de Programação
+### Engenharia de Software
+### Análise e Projeto de Algoritmos
+### Interação Humano-Computador
+### Banco de Dados
+### Projeto de Software
+
+## Disciplinas Optativas
+### Pesquisa Operacional
+### Linguagens Formais e Autômatos
+### Sistemas Operacionais
+### Compiladores
+### Redes de Computadores
+### Introdução à Língua Brasileira de Sinais
+### Sistemas Distribuídos
+### Metodologia e Experimentação em Engenharia de Software
+### Mercado e Economia de Software
+
+## Disciplinas Específicas de Engenharia de Software
+### Engenharia de Sistemas
+### Construção de Software
+### Modelagem de Software
+### Processos de Software
+### Domínios de Software
+### Processos de Qualidade de Software
+### Gerencia de Projeto de Software
+### Design de Software
+### Governança e Gestão de Serviços de Software
+### Arquitetura de Software
+### Requisitos de Software
+### Experiência de Usuário de Software
+### Software Concorrente Distribuído
+### Padrões de Arquitetura de Software
+### Teste de Software
+### Software para Sistemas Ubíquos 
+### Software para persistência de Dados
+### Prática em Engenharia de Software
 
 ## Aproveitamentos
 

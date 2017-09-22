@@ -33,7 +33,7 @@
 
 ## Núcleo Docente Estruturante (NDE)
 
-## Política e Gestão não-obrigatório
+## Política e gestão de estágio não obrigatório
 
 ## Trabalho de Conclusão de Curso (TCC)
 

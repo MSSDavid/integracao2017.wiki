@@ -31,7 +31,7 @@
 ### Disciplina "Prática em Engenharia de Software"
 ### Atividades Supervisionadas
 
-## Núcelo Docente Extruturante (NDE)
+## Núcleo Docente Estruturante (NDE)
 
 ## Política e Gestão não-obrigatório
 

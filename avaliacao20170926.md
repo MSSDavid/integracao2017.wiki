@@ -3,7 +3,7 @@ As atividades completamente feitas até o momento estarão destacadas em **negri
 
 1. **A “presença na web” é uma aplicação web.**
 1. _A aplicação web deve fazer uso de HTML5, CSS e JavaScript a serem executados no navegador (browser). Não é permitido o uso de plugins (por exemplo, Flash, Java, SilverLight, …)_ 
-1. Essa aplicação deverá estar acessível por meio de algum link a ser acrescentado na página oficial do curso (http://www.inf.ufg.br/engenharia-de-software).
+1. **Essa aplicação deverá estar acessível por meio de algum link a ser acrescentado na página oficial do curso (http://www.inf.ufg.br/engenharia-de-software).**
 1.  _A aplicação web não está restrita a padrões de cores, leiaute e outros elementos gráficos e de estilo atualmente empregados. Isso significa que pode ocorrer uma “ruptura” para o usuário que navega pelo portal do curso (fornecido acima) e clica no link que dá acesso à aplicação web._
 1.  _A aplicação web não deve fazer uso de serviço remoto e, se for o caso, deverá ser aprovado pelo patrocinador do projeto._
 1.  _A aplicação web deve permitir que o Projeto Pedagógico, versão PDF, possa ser baixado (PDF)._

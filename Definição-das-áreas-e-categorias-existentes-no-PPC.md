@@ -1,6 +1,6 @@
 ## Áreas
 
-## Introdução ao PCC
+## Introdução ao PPC
 ### Lista de Siglas
 ### Agradecimentos
 ### Apresentação

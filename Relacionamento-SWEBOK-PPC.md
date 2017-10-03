@@ -42,3 +42,21 @@
 * Processos de Software (software engineering process, chapter 8) 
 
 * Engenharia de Sistemas (computing foundations, chapter 13.43) 
+
+### 5º Período
+
+* Design de Software (Chapter 13: Computing Foundations - Chapter 13: Computing Foundations + 16. Basic Developer Human Factors +  )
+ 
+* Domínios de Software (SWEBOK v3)
+ 
+* Processos de Qualidade de Software (Software Quality, Chapter 10)
+ 
+* Gerência de Projeto de Software (Software Engineering Management, Chapter 7)
+
+### 6º Período
+
+* Software Concorrente e Distribuído (Chapter 13: Computing Foundations - 8. Basic Concept of a System + 9. Computer Organization + 14. Parallel and Distributed Computing ) + (Chapter 2: Software Design) 
+
+* Experiência do Usuário de Software (Chapter 13: Computing Foundations - 15. Basic User Human Factors +  Chapter 1: Software Requirements ) 
+
+* Arquitetura de Software (Chapter 2: Software Design - 3. Software Structure and Architecture +  ) 

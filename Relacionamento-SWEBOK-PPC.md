@@ -22,3 +22,23 @@
 * Álgebra Linear (Mathematical Foundations, Chapter 14.11, Algebraic Structures) 
 
 * Lógica Matemática (Mathematical Foundations, Chapter 14.2 Basic Logic ) 
+
+### 3º Período
+
+* Programação Orientada a Objetos (Computing Foundations - 3. Programming Fundamentals - 3.2. Programming Paradigms ) 
+
+* Algoritmos e Estruturas de Dados 2 (Computing Foundations - 6. Data Structure and Representations)+(Computing Foundations - 6. Data Structure and Representations -7. Algorithms and Complexity) 
+
+* Linguagens e Paradigmas de Programação (Computing Foundations - 3. Programming Fundamentals - 3.2. Programming Paradigms )+(Computing Foundations - 3. Programming Fundamentals - 4. Programming Language Basics) 
+
+* Engenharia de Software (SWEBOK v3) 
+ 
+### 4º Período
+
+* Construção de Software(software construction, chapter 3 ) 
+
+* Modelagem de Software (software design, chapter 2 ) 
+
+* Processos de Software (software engineering process, chapter 8) 
+
+* Engenharia de Sistemas (computing foundations, chapter 13.43) 

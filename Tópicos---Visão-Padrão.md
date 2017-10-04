@@ -25,3 +25,52 @@ Colocar o Link da Wiki - Git
 ### Requisitos Legais
 
 ### Matérias
+#### Disciplinas Obrigatórias:
+
+* Computação e Sociedade  
+* Introdução à Programação  
+* Cálculo 1A  
+* Fundamentos de Matemática para Computação  
+* Arquitetura de Computadores  
+* Algoritmos e Estrutura de Dados 1  
+* Probabilidade e Estatística A  
+* Álgebra Linear  
+* Lógica Matemática  
+* Programação Orientada a Objetos  
+* Algoritmos e Estrutura de Dados 2  
+* Linguagens e Paradigmas de Programação  
+* Engenharia de Software  
+* Análise e Projeto de Algoritmos  
+* Interação Humano-Computador  
+* Banco de Dados  
+* Projeto de Software  
+* Construção de Software  
+* Modelagem de Software  
+* Processos de Software  
+* Engenharia de Sistemas  
+* Design de Software  
+* Domínios de Software  
+* Processos de Qualidade de Software  
+* Gerência de Projeto de Software  
+* Software Concorrente e Distribuído  
+* Experiência do Usuário de Software  
+* Arquitetura de Software  
+* Requisitos de Software  
+* Governança e Gestão de Serviços de Software  
+* Software para Sistemas Ubíquos  
+* Software para Persistência de Dados  
+* Padrões de Arquitetura de Software  
+* Testes de Software  
+* Prática em Engenharia de Software  
+
+##### Disciplinas Optativas:
+
+* Pesquisa Operacional  
+* Linguagens Formais e Autômatos  
+* Sistemas Operacionais  
+* Compiladores  
+* Redes de Computadores  
+* Introdução à Língua Brasileira de Sinais  
+* Sistemas Distribuídos  
+* Metodologia e Experimentação em Engenharia de Software  
+* Mercado e Economia de Software  

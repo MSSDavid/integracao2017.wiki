@@ -79,7 +79,9 @@ Colocar o Link da Wiki - Git
 
 O egresso do BES é um profissional com capacitação sólida em engenharia de software. Essa capacitação advém de formação básica consistente em computação e de abrangente e aprofundada em engenharia de software.
 A (o) bacharel (a) em Engenharia de Software é capaz de efetivamente contribuir com equipes na produção de modelos abstratos de software e realiza-los por meio de código de qualidade. Essa contribuição é pautada por postura profissional e conduta ética.
+
 As habilidades do egresso incluem o que é necessário para lidar com requisitos de software, propor uma solução (software design), construí-la, testá-la e mantê-la, usando processos adequados.
+
 A Formação Técnica proposta para o BES está fundamentada em bases sólidas: as diretrizes curriculares nacionais, o guia do corpo de conhecimento da Engenharia de Software, o corpo de conhecimento recomendado para ser trabalhado em um curso de graduação, e o modelo de competência em Engenharia de Software. Em consequência, o conteúdo abordado no curso não diverge nas orientações nacionais nem internacionais. A organização dele, contudo é uma “contribuição” para área, dado que se baseia em experiências aprendidas nos anos anteriores, juntamente com uma visão holística do aprendizado em Engenharia de Software, o que contrasta com a frequente apresentação cartesiana dessa área.
 
 ### Equivalências
@@ -222,4 +224,5 @@ Metodologia e Experimentação em Engenharia de Software 64 NC – OBR Experimen
 ### Requisitos legais e normativos
 
 O curso de Bacharelado em Engenharia de Software comtempla requisitos legais específicos, a saber, Libras, Políticas de Educação Ambiental, e educação das Relações Étnico-raciais e para Ensino da História e Cultura Afro-brasileira e Indígena, conforme detalhado nas seções seguintes. 
+
 A atenção a tais requisitos se verifica por meio de disciplinas e de um Programa de Extensão, devidamente institucionalizado na unidade executora do curso. Está além do escopo do presente documento detalhar o Programa de Extensão. Abaixo, apenas aspectos relevantes para o PPC são destacados.

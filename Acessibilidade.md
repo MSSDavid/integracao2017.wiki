@@ -1,0 +1,5 @@
+### Algumas técnicas de acessibilidade para pessoas com necessidades especiais.
+* Botão "Ir para conteúdo" logo no começo da página, facilitando o foco no conteúdo da página, ajudando deficientes visuais e pessoas com dificuldades motoras.
+* Sub-itens em menus no site devem estar acessíveis não apenas pelo passar do mouse, mas sim pela tecla TAB. Sendo assim, ao selecionar um menu com a tecla TAB, o usuário terá acesso às sub categorias do menu, facilitando a navegação para pessoas que podem utilizar apenas o teclado.
+* Com o uso de imagens, deve haver uma descrição da imagem no texto associado à ela(seja o nome da imagem, link etc) para que deficientes visuais possam saber o que está na tela.
+* No caso de "Captchas"(Imagens contendo letras para provar que não é um robô) e Teclados Virtuais, devem ser disponibilizados maneiras acessíveis, como por exemplo: No lugar do Captcha, utilizar perguntas simples em texto como "Quantos dias há em uma semana?". Já no caso de teclados virtuais, botões com descrição semelhante ao item anterior.
